@@ -57,7 +57,11 @@ Once both Helm releases are successfully installed, open a web browser and visit
 
 You will now see the Cognigy.AI login screen:
 
+![](https://github.com/Bineeta24/Cognigy/blob/main/image1.jpg)
+
+Cognigy.Ai V4
 
 
+[Learn more about Congingy.AI login and configuration](https://www.google.com/url?q=https://docs.cognigy.com/ai/installation/installation-process/&sa=D&source=editors&ust=1709248088654920&usg=AOvVaw1PlW5qTFg7M-IoUwL7qohv)
 
 Welcome to the Project wiki!
